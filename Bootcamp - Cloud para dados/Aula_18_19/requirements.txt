@@ -19,7 +19,7 @@ colorama==0.4.6
 cryptography==43.0.3
 gitdb==4.0.11
 GitPython==3.1.43
-idna==3.10
+idna==3.15
 isodate==0.7.2
 Jinja2==3.1.4
 jsonschema==4.23.0
@@ -33,7 +33,7 @@ narwhals==1.11.1
 numpy==2.1.2
 packaging==24.1
 pandas==2.2.3
-pillow==10.4.0
+pillow==12.2.0
 portalocker==2.10.1
 protobuf==5.28.3
 pyarrow==18.0.0
@@ -58,5 +58,5 @@ toml==0.10.2
 tornado==6.4.1
 typing_extensions==4.12.2
 tzdata==2024.2
-urllib3==2.2.3
+urllib3==2.7.0
 watchdog==5.0.3
